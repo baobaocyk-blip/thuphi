@@ -1,0 +1,5 @@
+{
+  "name": "Quản Lý Thu Học Phí",
+  "description": "Ứng dụng quản lý học phí đơn giản dành cho giáo viên và trung tâm dạy thêm. Theo dõi học sinh, lớp học và trạng thái đóng tiền.",
+  "requestFramePermissions": []
+}
